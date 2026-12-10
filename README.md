@@ -1,6 +1,6 @@
 # 🎞️ Sanity Plugin: Cincopa Uploader
 
-A Sanity Studio v3 plugin for uploading and managing video assets with [Cincopa Video Platform](https://www.cincopa.com).
+A Sanity Studio v6 and v7 plugin for uploading and managing video assets with [Cincopa Video Platform](https://www.cincopa.com).
 
 This plugin enables editors to seamlessly upload and manage videos directly within the Sanity Studio interface.
 
@@ -34,7 +34,7 @@ This plugin enables editors to seamlessly upload and manage videos directly with
 npm install sanity-plugin-cincopa-uploader@latest
 ```
 
-> This plugin is built for **Sanity Studio v3**.
+> This plugin is built for **Sanity Studio v6 and v7** (6.27 or later).
 
 ### 🔑 Requirements
 
